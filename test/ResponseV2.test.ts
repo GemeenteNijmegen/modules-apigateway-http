@@ -14,11 +14,11 @@ describe('ok', () => {
   });
 
   test('300', () => {
-    expect(() => Response.ok(300)).toThrowError('Only 2xx statuscodes are allowed');
+    expect(() => Response.ok(300)).toThrow('Only 2xx statuscodes are allowed');
   });
 
   test('199', () => {
-    expect(() => Response.ok(199)).toThrowError('Only 2xx statuscodes are allowed');
+    expect(() => Response.ok(199)).toThrow('Only 2xx statuscodes are allowed');
   });
 
 });
